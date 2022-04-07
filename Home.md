@@ -4,7 +4,7 @@ windows start screen<br/>
 ios apps<br/>
 https://www.telerik.com/kendo-react-ui/components/layout/tilelayout/tiles/ <br/>
 https://docs.devexpress.com/WPF/DevExpress.Xpf.LayoutControl.TileLayoutControl#examples (video only)<br/>
-https://www.telerik.com/kendo-react-ui/components/layout/tilelayout/tiles/<br/>
+
 
 ### formal
 
